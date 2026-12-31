@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 535305255825678143}
   - component: {fileID: 1924143158881774174}
   - component: {fileID: -8988668606486032591}
+  - component: {fileID: -8510886608307659043}
   m_Layer: 0
   m_Name: pixil-frame-0_0
   m_TagString: Collectible
@@ -138,3 +139,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.68, y: 0.41}
   m_EdgeRadius: 0
+--- !u!114 &-8510886608307659043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2218295707082651947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa26b2cf9b7894544a83ca06d39db101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::collectible
+  Score: 0
+  ScoreText: {fileID: 0}

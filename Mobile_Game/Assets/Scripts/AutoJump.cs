@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class AutoJump : MonoBehaviour
 {
@@ -24,6 +25,16 @@ public class AutoJump : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+       
+    }
+    void OnBecameInvisible()
+    {
+        Debug.Log("Player left cam's view");
+        SceneManager.LoadScene(2);
+    }
+
+    void Die()
+    {
+        Destroy(gameObject);
     }
 }

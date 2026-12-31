@@ -1,11 +1,12 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Distance : MonoBehaviour
 {
     
     public Transform player;
-    public TMP_Text distanceText;
+    public Text distanceText;
 
     private float startingHeight;
     private float highestHeight;

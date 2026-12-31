@@ -7,6 +7,7 @@ public class LevelGen : MonoBehaviour
     public Transform player;
     public Camera cam;
 
+    
     public float minGap = 1.5f;
     public float maxGap = 2.5f;
     public float spawnAhead = 10f;
